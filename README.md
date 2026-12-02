@@ -19,3 +19,6 @@ Compiles all kernels with `-O2 -march=native -std=c11` into `bin\`.
 python run_benchmarks.py --cores P-Core:0,E-Core:12,LP-E-Core:20 --runs 3 --csv results.csv
 ```
 All Windows-specific core pinning (`SetProcessAffinityMask` via `ctypes`) is handled in `run_benchmarks.py`.
+
+
+(This microbenchmark suite was created using an LLM)
